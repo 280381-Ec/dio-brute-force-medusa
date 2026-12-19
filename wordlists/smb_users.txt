@@ -1,0 +1,12 @@
+games
+nobody
+user
+www-data
+root
+postgres
+mysql
+msfadmin
+sys
+service
+ftp
+tomcat55
